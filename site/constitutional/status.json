@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-01T03:04:23.162Z",
- "edition": "2026-11-30T03:53:03.476Z",
+ "updated_at": "2026-12-01T08:03:54.277Z",
+ "edition": "2026-12-01T04:33:39.295Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -1539,6 +1539,75 @@
    "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
    "miss": true,
    "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b1008675c089": {
+   "id": "b1008675c089",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "published",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "published_at": "2026-12-01T08:03:54.277Z",
+   "checked_at": "2026-12-01T07:39:11.742Z",
+   "body_hash": "e3b0c44298fc1c14"
+  },
+  "46518e27e28d": {
+   "id": "46518e27e28d",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "none",
+   "updated_at": "2026-12-01T08:03:54.570Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no article: the act is only in our headline or summary, which are not evidence (ruling 4)"
+  },
+  "7b7a9096e933": {
+   "id": "7b7a9096e933",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "none",
+   "updated_at": "2026-12-01T08:03:54.726Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "a98f6eddd75b": {
+   "id": "a98f6eddd75b",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "ccea3afb1c63": {
+   "id": "ccea3afb1c63",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "da313c5ce452": {
+   "id": "da313c5ce452",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "published",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "published_at": "2026-12-01T08:03:54.277Z",
+   "checked_at": "2026-12-01T07:39:44.417Z",
+   "body_hash": "bfe11d71498938a4"
+  },
+  "ac1ec31793f7": {
+   "id": "ac1ec31793f7",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
   }
  }
 }
