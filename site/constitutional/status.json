@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-04T11:29:37.323Z",
+ "updated_at": "2026-12-04T11:35:50.468Z",
  "edition": "2026-12-04T08:22:44.644Z",
  "stories": {
   "3a460b943ed5": {
@@ -1556,10 +1556,12 @@
    "id": "46518e27e28d",
    "printed_at": "2026-12-04T09:03:35.862Z",
    "eta": "2026-12-04T15:03:35.862Z",
-   "status": "coming",
-   "updated_at": "2026-12-04T11:30:46.500Z",
-   "attempts": 1,
-   "reopened_from": "2026-12-01T05:25:18.399Z"
+   "status": "none",
+   "updated_at": "2026-12-04T11:37:52.260Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-01T05:25:18.399Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
   },
   "7b7a9096e933": {
    "id": "7b7a9096e933",
@@ -1679,9 +1681,11 @@
    "id": "edfa65f8c1d3",
    "printed_at": "2026-12-04T09:03:35.862Z",
    "eta": "2026-12-04T15:03:35.862Z",
-   "status": "coming",
-   "updated_at": "2026-12-04T11:30:46.861Z",
-   "attempts": 1
+   "status": "none",
+   "updated_at": "2026-12-04T11:37:52.329Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
   },
   "e97ad5d2b781": {
    "id": "e97ad5d2b781",
@@ -1722,9 +1726,11 @@
    "id": "c988b836e622",
    "printed_at": "2026-12-04T09:03:35.862Z",
    "eta": "2026-12-04T15:03:35.862Z",
-   "status": "coming",
-   "updated_at": "2026-12-04T11:30:46.993Z",
-   "attempts": 1
+   "status": "none",
+   "updated_at": "2026-12-04T11:37:52.344Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "\"Nominations Sent to the Senate\" is a congress in the lexicon, not a president"
   }
  }
 }
