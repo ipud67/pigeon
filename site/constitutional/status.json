@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-05T07:37:11.100Z",
+ "updated_at": "2026-12-05T08:16:11.633Z",
  "edition": "2026-12-05T04:30:23.177Z",
  "stories": {
   "3a460b943ed5": {
@@ -1683,10 +1683,12 @@
    "id": "edfa65f8c1d3",
    "printed_at": "2026-12-05T05:17:11.839Z",
    "eta": "2026-12-05T11:17:11.839Z",
-   "status": "coming",
-   "updated_at": "2026-12-05T07:37:13.124Z",
-   "attempts": 1,
-   "reopened_from": "2026-12-04T09:03:35.862Z"
+   "status": "none",
+   "updated_at": "2026-12-05T08:16:12.067Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-04T09:03:35.862Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
   },
   "e97ad5d2b781": {
    "id": "e97ad5d2b781",
@@ -1778,11 +1780,12 @@
    "printed_at": "2026-12-05T05:17:11.839Z",
    "eta": "2026-12-05T11:17:11.839Z",
    "status": "published",
-   "updated_at": "2026-12-05T07:37:11.100Z",
+   "updated_at": "2026-12-05T08:17:00.088Z",
    "attempts": 1,
    "published_at": "2026-12-05T07:37:11.100Z",
    "checked_at": "2026-12-05T07:32:15.370Z",
-   "body_hash": "1313d0975edd2b4f"
+   "body_hash": "1313d0975edd2b4f",
+   "second_read_at": "2026-12-05T08:17:00.088Z"
   },
   "1fbf0711b1bd": {
    "id": "1fbf0711b1bd",
