@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-05T01:44:17.121Z",
- "edition": "2026-12-04T08:22:44.644Z",
+ "updated_at": "2026-12-05T07:37:11.100Z",
+ "edition": "2026-12-05T04:30:23.177Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -1662,14 +1662,13 @@
   },
   "420501061511": {
    "id": "420501061511",
-   "printed_at": "2026-12-03T05:13:40.447Z",
-   "eta": "2026-12-03T11:13:40.447Z",
-   "status": "none",
-   "updated_at": "2026-12-03T18:58:09.205Z",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "coming",
+   "updated_at": "2026-12-05T07:37:11.100Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
-   "miss": true,
-   "miss_reason": "did not pass the checks within 6 hours of print"
+   "reopened_from": "2026-12-03T05:13:40.447Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
   },
   "f2c05b056c4f": {
    "id": "f2c05b056c4f",
@@ -1682,13 +1681,12 @@
   },
   "edfa65f8c1d3": {
    "id": "edfa65f8c1d3",
-   "printed_at": "2026-12-04T09:03:35.862Z",
-   "eta": "2026-12-04T15:03:35.862Z",
-   "status": "none",
-   "updated_at": "2026-12-04T11:37:52.329Z",
-   "attempts": 2,
-   "miss": true,
-   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "coming",
+   "updated_at": "2026-12-05T07:37:13.124Z",
+   "attempts": 1,
+   "reopened_from": "2026-12-04T09:03:35.862Z"
   },
   "e97ad5d2b781": {
    "id": "e97ad5d2b781",
@@ -1720,14 +1718,13 @@
   },
   "87c559a7a04f": {
    "id": "87c559a7a04f",
-   "printed_at": "2026-12-04T09:03:35.862Z",
-   "eta": "2026-12-04T15:03:35.862Z",
-   "status": "none",
-   "updated_at": "2026-12-04T16:42:29.286Z",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "coming",
+   "updated_at": "2026-12-05T07:37:11.100Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
-   "miss": true,
-   "miss_reason": "did not pass the checks within 6 hours of print"
+   "reopened_from": "2026-12-04T09:03:35.862Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
   },
   "c988b836e622": {
    "id": "c988b836e622",
@@ -1738,6 +1735,64 @@
    "attempts": 2,
    "miss": true,
    "miss_reason": "\"Nominations Sent to the Senate\" is a congress in the lexicon, not a president"
+  },
+  "ca54ecec0a8b": {
+   "id": "ca54ecec0a8b",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "none",
+   "updated_at": "2026-12-05T07:37:13.160Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: actor: S1 is explicitly labeled non-evidence"
+  },
+  "22bd6d18c9d7": {
+   "id": "22bd6d18c9d7",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "coming",
+   "updated_at": "2026-12-05T07:37:11.100Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "8ce5d23c8896": {
+   "id": "8ce5d23c8896",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "not_due",
+   "updated_at": "2026-12-05T07:37:11.100Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "edc853480144": {
+   "id": "edc853480144",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "coming",
+   "updated_at": "2026-12-05T07:37:11.100Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "39eb13f3d00d": {
+   "id": "39eb13f3d00d",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "published",
+   "updated_at": "2026-12-05T07:37:11.100Z",
+   "attempts": 1,
+   "published_at": "2026-12-05T07:37:11.100Z",
+   "checked_at": "2026-12-05T07:32:15.370Z",
+   "body_hash": "1313d0975edd2b4f"
+  },
+  "1fbf0711b1bd": {
+   "id": "1fbf0711b1bd",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "none",
+   "updated_at": "2026-12-05T07:37:13.221Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: S3 describes shooting during altercation, not detain/deport/raid as defined for immigration-enforce"
   }
  }
 }
