@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-08T07:51:40.722Z",
+ "updated_at": "2026-12-08T08:57:43.306Z",
  "edition": "2026-12-08T04:28:28.263Z",
  "stories": {
   "3a460b943ed5": {
@@ -690,13 +690,14 @@
    "id": "e71b1aabbef2",
    "printed_at": "2026-11-08T05:00:29.695Z",
    "eta": "2026-11-08T11:00:29.695Z",
-   "status": "published",
-   "updated_at": "2026-11-08T08:28:44.641Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T08:10:00.914Z",
    "attempts": 1,
    "published_at": "2026-11-08T06:20:54.650Z",
    "checked_at": "2026-11-08T06:17:46.251Z",
    "body_hash": "e82790bc5a0d7366",
-   "second_read_at": "2026-11-08T08:28:44.641Z"
+   "second_read_at": "2026-11-08T08:28:44.641Z",
+   "withdrawn_at": "2026-12-08T08:10:00.914Z"
   },
   "c59394c3b9e0": {
    "id": "c59394c3b9e0",
@@ -802,14 +803,15 @@
    "id": "22a2726596ef",
    "printed_at": "2026-11-12T05:11:59.011Z",
    "eta": "2026-11-12T11:11:59.011Z",
-   "status": "published",
-   "updated_at": "2026-11-12T07:03:08.717Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T08:10:00.914Z",
    "attempts": 2,
    "reopened_from": "2026-11-09T05:06:51.916Z",
    "published_at": "2026-11-12T06:22:55.736Z",
    "checked_at": "2026-11-12T06:22:55.736Z",
    "body_hash": "c4c67449c0767516",
-   "second_read_at": "2026-11-12T07:03:08.717Z"
+   "second_read_at": "2026-11-12T07:03:08.717Z",
+   "withdrawn_at": "2026-12-08T08:10:00.914Z"
   },
   "827bfded6e09": {
    "id": "827bfded6e09",
@@ -1861,10 +1863,12 @@
    "id": "cfed8d62455d",
    "printed_at": "2026-12-08T05:13:13.064Z",
    "eta": "2026-12-08T11:13:13.064Z",
-   "status": "coming",
-   "updated_at": "2026-12-08T07:51:41.183Z",
-   "attempts": 1,
-   "reopened_from": "2026-12-07T05:07:49.254Z"
+   "status": "none",
+   "updated_at": "2026-12-08T08:57:43.807Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-07T05:07:49.254Z",
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: S8 only states length of service; no campaign act shown; power: retirement announcement is not a voter-qualification act; clause: clause governs electi"
   },
   "4617e86e5b92": {
    "id": "4617e86e5b92",
