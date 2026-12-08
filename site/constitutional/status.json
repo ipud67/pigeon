@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-08T01:09:28.787Z",
- "edition": "2026-12-07T04:22:14.941Z",
+ "updated_at": "2026-12-08T07:51:40.722Z",
+ "edition": "2026-12-08T04:28:28.263Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -1744,13 +1744,15 @@
   },
   "ca54ecec0a8b": {
    "id": "ca54ecec0a8b",
-   "printed_at": "2026-12-05T05:17:11.839Z",
-   "eta": "2026-12-05T11:17:11.839Z",
-   "status": "none",
-   "updated_at": "2026-12-05T07:37:13.160Z",
-   "attempts": 2,
-   "miss": true,
-   "miss_reason": "the worksheet could not be made correct: actor: S1 is explicitly labeled non-evidence"
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "published_at": "2026-12-08T07:51:40.722Z",
+   "checked_at": "2026-12-08T07:29:47.337Z",
+   "body_hash": "9f7eb67e97a93763",
+   "withdrawn_at": "2026-12-08T07:51:40.722Z"
   },
   "22bd6d18c9d7": {
    "id": "22bd6d18c9d7",
@@ -1846,23 +1848,23 @@
    "id": "e5159a8a9f13",
    "printed_at": "2026-12-06T05:10:12.972Z",
    "eta": "2026-12-06T11:10:12.972Z",
-   "status": "published",
-   "updated_at": "2026-12-06T08:06:55.187Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T07:08:13.887Z",
    "attempts": 2,
    "published_at": "2026-12-06T07:23:46.875Z",
    "checked_at": "2026-12-06T07:23:46.875Z",
    "body_hash": "4899d57cb5a9e135",
-   "second_read_at": "2026-12-06T08:06:55.187Z"
+   "second_read_at": "2026-12-06T08:06:55.187Z",
+   "withdrawn_at": "2026-12-08T07:08:13.887Z"
   },
   "cfed8d62455d": {
    "id": "cfed8d62455d",
-   "printed_at": "2026-12-07T05:07:49.254Z",
-   "eta": "2026-12-07T11:07:49.254Z",
-   "status": "none",
-   "updated_at": "2026-12-07T07:23:33.141Z",
-   "attempts": 2,
-   "miss": true,
-   "miss_reason": "the worksheet could not be made correct: power: no founding fact for the chosen power (elections-time-place-manner) is in the worksheet; choose a power that has one listed, and use a fact listed under"
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "coming",
+   "updated_at": "2026-12-08T07:51:41.183Z",
+   "attempts": 1,
+   "reopened_from": "2026-12-07T05:07:49.254Z"
   },
   "4617e86e5b92": {
    "id": "4617e86e5b92",
@@ -1919,6 +1921,73 @@
    "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
    "miss": true,
    "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b9e911542d74": {
+   "id": "b9e911542d74",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "coming",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "4d16e56e76b2": {
+   "id": "4d16e56e76b2",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "none",
+   "updated_at": "2026-12-08T07:53:38.275Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: no row in the actor-to-clause map for a federal-court doing \"enforce\""
+  },
+  "6aa1db2e32b3": {
+   "id": "6aa1db2e32b3",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "not_due",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "73409300fa76": {
+   "id": "73409300fa76",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "coming",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "f4922a269317": {
+   "id": "f4922a269317",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "not_due",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "140d017ae7d1": {
+   "id": "140d017ae7d1",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "published_at": "2026-12-08T07:51:40.722Z",
+   "checked_at": "2026-12-08T07:30:03.015Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "withdrawn_at": "2026-12-08T07:51:40.722Z"
+  },
+  "d5c32d127cd8": {
+   "id": "d5c32d127cd8",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "coming",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
   }
  }
 }
