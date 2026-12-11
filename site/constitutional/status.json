@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-11T01:57:39.102Z",
- "edition": "2026-12-10T04:25:18.962Z",
+ "updated_at": "2026-12-11T07:43:16.201Z",
+ "edition": "2026-12-11T04:28:13.551Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -1749,11 +1749,11 @@
    "printed_at": "2026-12-08T05:13:13.064Z",
    "eta": "2026-12-08T11:13:13.064Z",
    "status": "published",
-   "updated_at": "2026-12-10T07:48:55.918Z",
+   "updated_at": "2026-12-11T07:43:58.032Z",
    "attempts": 1,
    "published_at": "2026-12-08T07:51:40.722Z",
    "checked_at": "2026-12-08T07:29:47.337Z",
-   "body_hash": "d6356e4f3cca2f30",
+   "body_hash": "c1b8954e3be0de0e",
    "restored_at": "2026-12-08T09:09:27.407Z",
    "second_read_at": "2026-12-08T09:51:43.263Z"
   },
@@ -1992,15 +1992,13 @@
   },
   "d5c32d127cd8": {
    "id": "d5c32d127cd8",
-   "printed_at": "2026-12-10T05:12:11.028Z",
-   "eta": "2026-12-10T11:12:11.028Z",
-   "status": "none",
-   "updated_at": "2026-12-10T16:37:24.845Z",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "coming",
+   "updated_at": "2026-12-11T07:43:16.201Z",
    "attempts": 0,
    "reopened_from": "2026-12-08T05:13:13.064Z",
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
-   "miss": true,
-   "miss_reason": "did not pass the checks within 6 hours of print"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
   },
   "04639229c661": {
    "id": "04639229c661",
@@ -2094,14 +2092,13 @@
   },
   "2f183d4f5548": {
    "id": "2f183d4f5548",
-   "printed_at": "2026-12-10T05:12:11.028Z",
-   "eta": "2026-12-10T11:12:11.028Z",
-   "status": "none",
-   "updated_at": "2026-12-10T16:37:24.845Z",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "coming",
+   "updated_at": "2026-12-11T07:43:16.201Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
-   "miss": true,
-   "miss_reason": "did not pass the checks within 6 hours of print"
+   "reopened_from": "2026-12-10T05:12:11.028Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
   },
   "b9e7a1a979e6": {
    "id": "b9e7a1a979e6",
@@ -2139,6 +2136,57 @@
    "updated_at": "2026-12-10T07:47:54.014Z",
    "attempts": 1,
    "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "276d60572783": {
+   "id": "276d60572783",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:24:33.404Z",
+   "body_hash": "dd132eb417fad286"
+  },
+  "fc811f4c75a1": {
+   "id": "fc811f4c75a1",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:24:54.877Z",
+   "body_hash": "eeea24345ce87a14"
+  },
+  "90fe2d60eac0": {
+   "id": "90fe2d60eac0",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "not_due",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "3302cc59fea8": {
+   "id": "3302cc59fea8",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "coming",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "f768eb5ceff4": {
+   "id": "f768eb5ceff4",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:25:10.687Z",
+   "body_hash": "bb1b34c916fdcc77"
   }
  }
 }
