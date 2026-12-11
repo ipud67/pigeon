@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-11T10:36:17.544Z",
+ "updated_at": "2026-12-11T11:26:14.482Z",
  "edition": "2026-12-11T04:28:13.551Z",
  "stories": {
   "3a460b943ed5": {
@@ -1994,11 +1994,13 @@
    "id": "d5c32d127cd8",
    "printed_at": "2026-12-11T05:09:53.884Z",
    "eta": "2026-12-11T11:09:53.884Z",
-   "status": "coming",
-   "updated_at": "2026-12-11T07:43:16.201Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
    "attempts": 0,
    "reopened_from": "2026-12-08T05:13:13.064Z",
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
   },
   "04639229c661": {
    "id": "04639229c661",
@@ -2094,11 +2096,13 @@
    "id": "2f183d4f5548",
    "printed_at": "2026-12-11T05:09:53.884Z",
    "eta": "2026-12-11T11:09:53.884Z",
-   "status": "coming",
-   "updated_at": "2026-12-11T07:43:16.201Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
    "attempts": 0,
    "reopened_from": "2026-12-10T05:12:11.028Z",
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
   },
   "b9e7a1a979e6": {
    "id": "b9e7a1a979e6",
@@ -2174,10 +2178,12 @@
    "id": "3302cc59fea8",
    "printed_at": "2026-12-11T05:09:53.884Z",
    "eta": "2026-12-11T11:09:53.884Z",
-   "status": "coming",
-   "updated_at": "2026-12-11T07:43:16.201Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
   },
   "f768eb5ceff4": {
    "id": "f768eb5ceff4",
