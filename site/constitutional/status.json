@@ -1,0 +1,2201 @@
+{
+ "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
+ "updated_at": "2026-12-11T22:04:41.404Z",
+ "edition": "2026-12-11T04:28:13.551Z",
+ "stories": {
+  "3a460b943ed5": {
+   "id": "3a460b943ed5",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "d7ab33e0dd47": {
+   "id": "d7ab33e0dd47",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "f15b6dc58666": {
+   "id": "f15b6dc58666",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "56727843b5d1": {
+   "id": "56727843b5d1",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "published",
+   "updated_at": "2026-11-01T13:27:32.318Z",
+   "attempts": 1,
+   "published_at": "2026-11-01T12:30:36.525Z",
+   "checked_at": "2026-11-01T10:38:10.866Z",
+   "body_hash": "47e2292c55e5e2ca",
+   "second_read_at": "2026-11-01T13:27:32.318Z"
+  },
+  "52fbe010482e": {
+   "id": "52fbe010482e",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "4b44fde5fe21": {
+   "id": "4b44fde5fe21",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "3f79a75006e9": {
+   "id": "3f79a75006e9",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "e601f23e46ea": {
+   "id": "e601f23e46ea",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "3653dcdde845": {
+   "id": "3653dcdde845",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "ea83e082e19c": {
+   "id": "ea83e082e19c",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "77780998cd9d": {
+   "id": "77780998cd9d",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "b7fcf7d5fead": {
+   "id": "b7fcf7d5fead",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "62fcc99c06e8": {
+   "id": "62fcc99c06e8",
+   "printed_at": "2026-10-28T08:12:49.832Z",
+   "eta": "2026-10-28T14:12:49.832Z",
+   "status": "none",
+   "updated_at": "2026-10-28T19:56:54.605Z",
+   "attempts": 0
+  },
+  "c921c92798ca": {
+   "id": "c921c92798ca",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "c93ab35fb02d": {
+   "id": "c93ab35fb02d",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T16:17:54.078Z",
+   "attempts": 0
+  },
+  "9a7c11f7e64a": {
+   "id": "9a7c11f7e64a",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "fea0c59d74a7": {
+   "id": "fea0c59d74a7",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "cbc321438f45": {
+   "id": "cbc321438f45",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "0c3165803439": {
+   "id": "0c3165803439",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "75cfc019ae4c": {
+   "id": "75cfc019ae4c",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "201773d5ce00": {
+   "id": "201773d5ce00",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "ef7369ba1480": {
+   "id": "ef7369ba1480",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "b6053daed247": {
+   "id": "b6053daed247",
+   "printed_at": "2026-10-29T19:16:45.555Z",
+   "eta": "2026-10-30T01:16:45.555Z",
+   "status": "none",
+   "updated_at": "2026-10-30T01:35:14.451Z",
+   "attempts": 1
+  },
+  "58a22155f9c0": {
+   "id": "58a22155f9c0",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "ef0fea490bce": {
+   "id": "ef0fea490bce",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "00730d73b772": {
+   "id": "00730d73b772",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "66c467751b6c": {
+   "id": "66c467751b6c",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "3b36d53013bd": {
+   "id": "3b36d53013bd",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "3918c187e8e9": {
+   "id": "3918c187e8e9",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T16:17:54.078Z",
+   "attempts": 0
+  },
+  "cf8974ecc26e": {
+   "id": "cf8974ecc26e",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "708d9f8c2bef": {
+   "id": "708d9f8c2bef",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "5e4a6ec058c8": {
+   "id": "5e4a6ec058c8",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "5badde47271d": {
+   "id": "5badde47271d",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "9c81764a3d2c": {
+   "id": "9c81764a3d2c",
+   "printed_at": "2026-10-30T07:21:09.522Z",
+   "eta": "2026-10-30T13:21:09.522Z",
+   "status": "none",
+   "updated_at": "2026-10-30T13:55:37.253Z",
+   "attempts": 0
+  },
+  "21540b9bad30": {
+   "id": "21540b9bad30",
+   "printed_at": "2026-10-31T07:28:16.840Z",
+   "eta": "2026-10-31T13:28:16.840Z",
+   "status": "none",
+   "updated_at": "2026-10-31T14:13:06.806Z",
+   "attempts": 0
+  },
+  "bb7c4c91e0c6": {
+   "id": "bb7c4c91e0c6",
+   "printed_at": "2026-10-31T07:28:16.840Z",
+   "eta": "2026-10-31T13:28:16.840Z",
+   "status": "none",
+   "updated_at": "2026-10-31T14:13:06.806Z",
+   "attempts": 0
+  },
+  "6e85042e3b51": {
+   "id": "6e85042e3b51",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:24:15.092Z",
+   "attempts": 2
+  },
+  "d1019449faf0": {
+   "id": "d1019449faf0",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:53.866Z",
+   "attempts": 1
+  },
+  "a7adb23069cb": {
+   "id": "a7adb23069cb",
+   "printed_at": "2026-10-31T07:28:16.840Z",
+   "eta": "2026-10-31T13:28:16.840Z",
+   "status": "none",
+   "updated_at": "2026-10-31T14:13:06.806Z",
+   "attempts": 0
+  },
+  "3ae32794b747": {
+   "id": "3ae32794b747",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T16:17:54.078Z",
+   "attempts": 0
+  },
+  "2c5a40407bd7": {
+   "id": "2c5a40407bd7",
+   "printed_at": "2026-10-31T07:28:16.840Z",
+   "eta": "2026-10-31T13:28:16.840Z",
+   "status": "none",
+   "updated_at": "2026-10-31T14:13:06.806Z",
+   "attempts": 0
+  },
+  "8cee44f3c83d": {
+   "id": "8cee44f3c83d",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:22:39.224Z",
+   "attempts": 1
+  },
+  "37ec08775e18": {
+   "id": "37ec08775e18",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:30:38.837Z",
+   "attempts": 2
+  },
+  "51e359b9fc01": {
+   "id": "51e359b9fc01",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:30:38.840Z",
+   "attempts": 2
+  },
+  "e5a7085b921c": {
+   "id": "e5a7085b921c",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "not_due",
+   "updated_at": "2026-11-05T06:50:38.351Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "af2984609306": {
+   "id": "af2984609306",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:22:41.222Z",
+   "attempts": 1
+  },
+  "c5768e23d659": {
+   "id": "c5768e23d659",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:30:38.952Z",
+   "attempts": 2
+  },
+  "eebe3f416d03": {
+   "id": "eebe3f416d03",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:24:15.097Z",
+   "attempts": 2
+  },
+  "a971ad3ed783": {
+   "id": "a971ad3ed783",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:53.877Z",
+   "attempts": 1
+  },
+  "e21437b4a0f1": {
+   "id": "e21437b4a0f1",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:30:39.033Z",
+   "attempts": 2
+  },
+  "403ba17004fd": {
+   "id": "403ba17004fd",
+   "printed_at": "2026-11-01T09:16:40.717Z",
+   "eta": "2026-11-01T15:16:40.717Z",
+   "status": "none",
+   "updated_at": "2026-11-01T12:22:41.418Z",
+   "attempts": 1
+  },
+  "9c50337615b3": {
+   "id": "9c50337615b3",
+   "printed_at": "2026-11-08T05:00:29.695Z",
+   "eta": "2026-11-08T11:00:29.695Z",
+   "status": "published",
+   "updated_at": "2026-11-08T09:06:03.459Z",
+   "attempts": 1,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "published_at": "2026-11-08T08:28:04.551Z",
+   "checked_at": "2026-11-08T08:28:04.551Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-08T09:06:03.459Z"
+  },
+  "7f71d50e0d5a": {
+   "id": "7f71d50e0d5a",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:53.879Z",
+   "attempts": 2
+  },
+  "33e82ac5d9c1": {
+   "id": "33e82ac5d9c1",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:53.604Z",
+   "attempts": 1
+  },
+  "52d9dcaee8dc": {
+   "id": "52d9dcaee8dc",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:56.123Z",
+   "attempts": 2
+  },
+  "a486289b30ae": {
+   "id": "a486289b30ae",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:53.604Z",
+   "attempts": 1
+  },
+  "188789e82b0d": {
+   "id": "188789e82b0d",
+   "printed_at": "2026-11-02T09:11:48.902Z",
+   "eta": "2026-11-02T15:11:48.902Z",
+   "status": "none",
+   "updated_at": "2026-11-02T10:16:56.126Z",
+   "attempts": 2
+  },
+  "b4c624316439": {
+   "id": "b4c624316439",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "published",
+   "updated_at": "2026-11-04T17:56:31.100Z",
+   "attempts": 1,
+   "published_at": "2026-11-04T17:15:02.764Z",
+   "checked_at": "2026-11-04T17:11:08.232Z",
+   "body_hash": "f1796c2df6ff821b",
+   "second_read_at": "2026-11-04T17:56:31.100Z"
+  },
+  "5337333bbcda": {
+   "id": "5337333bbcda",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "none",
+   "updated_at": "2026-11-04T17:15:05.884Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "3bc4d23675be": {
+   "id": "3bc4d23675be",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "none",
+   "updated_at": "2026-11-04T17:15:05.970Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "1577239b520d": {
+   "id": "1577239b520d",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "none",
+   "updated_at": "2026-11-04T17:15:06.064Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "b9d37e59be5d": {
+   "id": "b9d37e59be5d",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "none",
+   "updated_at": "2026-11-12T13:15:36.737Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-04T12:29:07.967Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "e3a8fa62e5e9": {
+   "id": "e3a8fa62e5e9",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "none",
+   "updated_at": "2026-11-04T17:15:06.250Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "e00a8595989c": {
+   "id": "e00a8595989c",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "none",
+   "updated_at": "2026-11-05T07:53:40.295Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "f7afa8c31a1a": {
+   "id": "f7afa8c31a1a",
+   "printed_at": "2026-11-14T05:07:37.272Z",
+   "eta": "2026-11-14T11:07:37.272Z",
+   "status": "none",
+   "updated_at": "2026-11-14T08:45:39.708Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-04T12:29:07.967Z",
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: power: no founding fact for the chosen power (elections-time-place-manner) is in the worksheet; choose a power that has one listed, and use a fact listed under"
+  },
+  "4726ebae8cfb": {
+   "id": "4726ebae8cfb",
+   "printed_at": "2026-11-04T12:29:07.967Z",
+   "eta": "2026-11-04T18:29:07.967Z",
+   "status": "none",
+   "updated_at": "2026-11-04T17:15:06.338Z",
+   "attempts": 1,
+   "miss": true,
+   "miss_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "4f474e22f312": {
+   "id": "4f474e22f312",
+   "printed_at": "2026-11-07T05:12:59.885Z",
+   "eta": "2026-11-07T11:12:59.885Z",
+   "status": "none",
+   "updated_at": "2026-11-07T11:49:25.181Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "aa8331f144d8": {
+   "id": "aa8331f144d8",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "published",
+   "updated_at": "2026-11-05T07:54:35.107Z",
+   "attempts": 1,
+   "published_at": "2026-11-05T07:13:03.194Z",
+   "checked_at": "2026-11-05T07:13:03.194Z",
+   "body_hash": "bd5ba892b79f41ac",
+   "fixed_before_live": 1,
+   "second_read_at": "2026-11-05T07:54:35.107Z"
+  },
+  "8768bf29d59a": {
+   "id": "8768bf29d59a",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "none",
+   "updated_at": "2026-11-05T07:53:40.471Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "a927ffd3ed3d": {
+   "id": "a927ffd3ed3d",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "none",
+   "updated_at": "2026-11-05T07:53:40.565Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "878e554ef122": {
+   "id": "878e554ef122",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "none",
+   "updated_at": "2026-11-05T07:53:40.643Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "d1125c01fab0": {
+   "id": "d1125c01fab0",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "not_due",
+   "updated_at": "2026-11-05T07:07:59.192Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "72d2a8234a83": {
+   "id": "72d2a8234a83",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "none",
+   "updated_at": "2026-11-05T07:53:40.731Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing states the point plainly; applies it to this event with exact facts"
+  },
+  "ba5d9bbc576a": {
+   "id": "ba5d9bbc576a",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "not_due",
+   "updated_at": "2026-11-05T07:12:26.628Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "1bfee4f85db8": {
+   "id": "1bfee4f85db8",
+   "printed_at": "2026-11-05T05:47:02.352Z",
+   "eta": "2026-11-05T11:47:02.352Z",
+   "status": "not_due",
+   "updated_at": "2026-11-05T07:12:32.317Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "83b70da40e66": {
+   "id": "83b70da40e66",
+   "printed_at": "2026-11-06T05:43:26.370Z",
+   "eta": "2026-11-06T11:43:26.370Z",
+   "status": "not_due",
+   "updated_at": "2026-11-06T06:34:10.476Z",
+   "attempts": 1,
+   "not_due_reason": "no row in the actor-to-clause map for a doj doing \"regulate\""
+  },
+  "07bdc63c670e": {
+   "id": "07bdc63c670e",
+   "printed_at": "2026-11-06T05:43:26.370Z",
+   "eta": "2026-11-06T11:43:26.370Z",
+   "status": "none",
+   "updated_at": "2026-11-06T13:02:14.587Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "ad30c06e807d": {
+   "id": "ad30c06e807d",
+   "printed_at": "2026-11-09T05:06:51.916Z",
+   "eta": "2026-11-09T11:06:51.916Z",
+   "status": "none",
+   "updated_at": "2026-11-09T12:02:50.322Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "e71b1aabbef2": {
+   "id": "e71b1aabbef2",
+   "printed_at": "2026-11-08T05:00:29.695Z",
+   "eta": "2026-11-08T11:00:29.695Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T08:10:00.914Z",
+   "attempts": 1,
+   "published_at": "2026-11-08T06:20:54.650Z",
+   "checked_at": "2026-11-08T06:17:46.251Z",
+   "body_hash": "e82790bc5a0d7366",
+   "second_read_at": "2026-11-08T08:28:44.641Z",
+   "withdrawn_at": "2026-12-08T08:10:00.914Z"
+  },
+  "c59394c3b9e0": {
+   "id": "c59394c3b9e0",
+   "printed_at": "2026-11-07T05:12:59.885Z",
+   "eta": "2026-11-07T11:12:59.885Z",
+   "status": "not_due",
+   "updated_at": "2026-11-07T08:44:43.133Z",
+   "attempts": 1,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "6e63320eb6b2": {
+   "id": "6e63320eb6b2",
+   "printed_at": "2026-11-07T05:12:59.885Z",
+   "eta": "2026-11-07T11:12:59.885Z",
+   "status": "none",
+   "updated_at": "2026-11-07T11:49:25.181Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "1e7846005855": {
+   "id": "1e7846005855",
+   "printed_at": "2026-11-07T05:12:59.885Z",
+   "eta": "2026-11-07T11:12:59.885Z",
+   "status": "none",
+   "updated_at": "2026-11-07T11:49:25.181Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "224d0d9ace2a": {
+   "id": "224d0d9ace2a",
+   "printed_at": "2026-11-07T05:12:59.885Z",
+   "eta": "2026-11-07T11:12:59.885Z",
+   "status": "none",
+   "updated_at": "2026-11-07T06:22:56.601Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "faed14ade2b3": {
+   "id": "faed14ade2b3",
+   "printed_at": "2026-11-08T05:00:29.695Z",
+   "eta": "2026-11-08T11:00:29.695Z",
+   "status": "published",
+   "updated_at": "2026-11-08T08:29:47.619Z",
+   "attempts": 1,
+   "published_at": "2026-11-08T06:20:54.650Z",
+   "checked_at": "2026-11-08T06:17:22.476Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-08T08:29:47.619Z"
+  },
+  "0afd2de4dd60": {
+   "id": "0afd2de4dd60",
+   "printed_at": "2026-11-08T05:00:29.695Z",
+   "eta": "2026-11-08T11:00:29.695Z",
+   "status": "published",
+   "updated_at": "2026-11-08T08:30:14.869Z",
+   "attempts": 1,
+   "published_at": "2026-11-08T06:20:54.650Z",
+   "checked_at": "2026-11-08T06:16:49.917Z",
+   "body_hash": "c945cbdbe991dbe3",
+   "second_read_at": "2026-11-08T08:30:14.869Z"
+  },
+  "6773f7a026df": {
+   "id": "6773f7a026df",
+   "printed_at": "2026-11-09T05:06:51.916Z",
+   "eta": "2026-11-09T11:06:51.916Z",
+   "status": "none",
+   "updated_at": "2026-11-09T12:02:50.322Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "acfc934cb8d5": {
+   "id": "acfc934cb8d5",
+   "printed_at": "2026-11-08T05:00:29.695Z",
+   "eta": "2026-11-08T11:00:29.695Z",
+   "status": "published",
+   "updated_at": "2026-11-08T09:06:39.149Z",
+   "attempts": 1,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "published_at": "2026-11-08T08:28:04.594Z",
+   "checked_at": "2026-11-08T08:28:04.594Z",
+   "body_hash": "b9674a8ed0e7970f",
+   "second_read_at": "2026-11-08T09:06:39.149Z"
+  },
+  "d8c5a50fb19e": {
+   "id": "d8c5a50fb19e",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "not_due",
+   "updated_at": "2026-11-10T06:12:44.062Z",
+   "attempts": 1,
+   "reopened_from": "2026-11-09T05:06:51.916Z",
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "22a2726596ef": {
+   "id": "22a2726596ef",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T08:10:00.914Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-09T05:06:51.916Z",
+   "published_at": "2026-11-12T06:22:55.736Z",
+   "checked_at": "2026-11-12T06:22:55.736Z",
+   "body_hash": "c4c67449c0767516",
+   "second_read_at": "2026-11-12T07:03:08.717Z",
+   "withdrawn_at": "2026-12-08T08:10:00.914Z"
+  },
+  "827bfded6e09": {
+   "id": "827bfded6e09",
+   "printed_at": "2026-11-09T05:06:51.916Z",
+   "eta": "2026-11-09T11:06:51.916Z",
+   "status": "published",
+   "updated_at": "2026-11-09T07:40:40.281Z",
+   "attempts": 1,
+   "published_at": "2026-11-09T06:17:43.900Z",
+   "checked_at": "2026-11-09T06:13:56.195Z",
+   "body_hash": "96b98a9862a21315",
+   "second_read_at": "2026-11-09T07:40:40.281Z"
+  },
+  "44c9dba841ae": {
+   "id": "44c9dba841ae",
+   "printed_at": "2026-11-09T05:06:51.916Z",
+   "eta": "2026-11-09T11:06:51.916Z",
+   "status": "published",
+   "updated_at": "2026-11-09T07:41:20.784Z",
+   "attempts": 1,
+   "published_at": "2026-11-09T06:17:43.900Z",
+   "checked_at": "2026-11-09T06:14:36.577Z",
+   "body_hash": "282aa9dae57880ff",
+   "second_read_at": "2026-11-09T07:41:20.784Z"
+  },
+  "1aa0c4362ab8": {
+   "id": "1aa0c4362ab8",
+   "printed_at": "2026-11-09T05:06:51.916Z",
+   "eta": "2026-11-09T11:06:51.916Z",
+   "status": "not_due",
+   "updated_at": "2026-11-09T06:17:43.900Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "35af15e328ca": {
+   "id": "35af15e328ca",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "none",
+   "updated_at": "2026-11-10T11:37:21.158Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "7ba15f3d3a6a": {
+   "id": "7ba15f3d3a6a",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "published",
+   "updated_at": "2026-11-10T06:45:36.356Z",
+   "attempts": 1,
+   "published_at": "2026-11-10T06:12:43.528Z",
+   "checked_at": "2026-11-10T06:08:08.621Z",
+   "body_hash": "f22b9c63d69e5dd3",
+   "second_read_at": "2026-11-10T06:45:36.356Z"
+  },
+  "24f92932bcd2": {
+   "id": "24f92932bcd2",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "none",
+   "updated_at": "2026-11-10T06:12:45.736Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no checked founding fact covers the powers this act may use (impeach)"
+  },
+  "c7ce15d3cbb1": {
+   "id": "c7ce15d3cbb1",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "not_due",
+   "updated_at": "2026-11-10T06:12:43.528Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "0e5246375ac5": {
+   "id": "0e5246375ac5",
+   "printed_at": "2026-11-11T05:13:03.918Z",
+   "eta": "2026-11-11T11:13:03.918Z",
+   "status": "none",
+   "updated_at": "2026-11-11T11:16:07.866Z",
+   "attempts": 1,
+   "reopened_from": "2026-11-10T05:09:44.936Z",
+   "waiting_reason": "retry skipped: retry money for today is used ($0.3021 of $0.30, $1.50 of the day left)",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "2dc7c275a6f4": {
+   "id": "2dc7c275a6f4",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "none",
+   "updated_at": "2026-11-10T06:12:45.952Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "62ef2b43ff44": {
+   "id": "62ef2b43ff44",
+   "printed_at": "2026-11-10T05:09:44.936Z",
+   "eta": "2026-11-10T11:09:44.936Z",
+   "status": "not_due",
+   "updated_at": "2026-11-10T06:12:43.528Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "4fbef367a144": {
+   "id": "4fbef367a144",
+   "printed_at": "2026-11-16T05:31:51.839Z",
+   "eta": "2026-11-16T11:31:51.839Z",
+   "status": "published",
+   "updated_at": "2026-11-16T07:40:57.169Z",
+   "attempts": 1,
+   "published_at": "2026-11-16T07:07:04.323Z",
+   "checked_at": "2026-11-16T07:00:32.207Z",
+   "body_hash": "53473de8356d0ff1",
+   "second_read_at": "2026-11-16T07:40:57.169Z"
+  },
+  "4538b730a451": {
+   "id": "4538b730a451",
+   "printed_at": "2026-11-11T05:13:03.918Z",
+   "eta": "2026-11-11T11:13:03.918Z",
+   "status": "not_due",
+   "updated_at": "2026-11-11T06:24:08.161Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "722d810ddbf2": {
+   "id": "722d810ddbf2",
+   "printed_at": "2026-11-11T05:13:03.918Z",
+   "eta": "2026-11-11T11:13:03.918Z",
+   "status": "published",
+   "updated_at": "2026-11-11T07:02:28.076Z",
+   "attempts": 1,
+   "published_at": "2026-11-11T06:24:08.161Z",
+   "checked_at": "2026-11-11T06:20:54.919Z",
+   "body_hash": "514c01e6730cfec0",
+   "second_read_at": "2026-11-11T07:02:28.076Z"
+  },
+  "70de29537a52": {
+   "id": "70de29537a52",
+   "printed_at": "2026-11-11T05:13:03.918Z",
+   "eta": "2026-11-11T11:13:03.918Z",
+   "status": "none",
+   "updated_at": "2026-11-11T11:16:07.866Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "1c10d631e7fb": {
+   "id": "1c10d631e7fb",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "none",
+   "updated_at": "2026-11-12T13:15:36.737Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-11T05:13:03.918Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "76743a44c04d": {
+   "id": "76743a44c04d",
+   "printed_at": "2026-11-14T05:07:37.272Z",
+   "eta": "2026-11-14T11:07:37.272Z",
+   "status": "none",
+   "updated_at": "2026-11-14T12:18:17.667Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-12T05:11:59.011Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "0ac8683aa37f": {
+   "id": "0ac8683aa37f",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "none",
+   "updated_at": "2026-11-12T13:15:36.737Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "1ab1a1bd4442": {
+   "id": "1ab1a1bd4442",
+   "printed_at": "2026-11-14T05:07:37.272Z",
+   "eta": "2026-11-14T11:07:37.272Z",
+   "status": "none",
+   "updated_at": "2026-11-14T12:18:17.667Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-12T05:11:59.011Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "e3bf5c5eb910": {
+   "id": "e3bf5c5eb910",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "not_due",
+   "updated_at": "2026-11-12T06:10:18.640Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "c2f5cf8ac15d": {
+   "id": "c2f5cf8ac15d",
+   "printed_at": "2026-11-12T05:11:59.011Z",
+   "eta": "2026-11-12T11:11:59.011Z",
+   "status": "none",
+   "updated_at": "2026-11-12T13:15:36.737Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "4d15c7b24b6b": {
+   "id": "4d15c7b24b6b",
+   "printed_at": "2026-11-15T05:14:34.630Z",
+   "eta": "2026-11-15T11:14:34.630Z",
+   "status": "none",
+   "updated_at": "2026-11-15T07:19:42.951Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-13T05:08:57.211Z",
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: actor: S1 is marked not evidence; S6-S9 name no actor or nominating act; action: S6 states only the office and term, not the nomination act itself"
+  },
+  "f124c8a20f23": {
+   "id": "f124c8a20f23",
+   "printed_at": "2026-11-26T04:56:58.321Z",
+   "eta": "2026-11-26T10:56:58.321Z",
+   "status": "none",
+   "updated_at": "2026-11-26T11:30:32.389Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-14T05:07:37.272Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "3b1438701d9c": {
+   "id": "3b1438701d9c",
+   "printed_at": "2026-11-17T05:26:29.744Z",
+   "eta": "2026-11-17T11:26:29.744Z",
+   "status": "published",
+   "updated_at": "2026-11-17T07:47:24.527Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-14T05:07:37.272Z",
+   "published_at": "2026-11-17T07:07:34.463Z",
+   "checked_at": "2026-11-17T07:07:34.463Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-17T07:47:24.527Z",
+   "fixed_at": "2026-11-17T07:47:24.527Z",
+   "live_changed": true
+  },
+  "e36eb761a8a6": {
+   "id": "e36eb761a8a6",
+   "printed_at": "2026-11-14T05:07:37.272Z",
+   "eta": "2026-11-14T11:07:37.272Z",
+   "status": "not_due",
+   "updated_at": "2026-11-14T06:09:38.379Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "6464f1dc7032": {
+   "id": "6464f1dc7032",
+   "printed_at": "2026-11-18T05:11:13.387Z",
+   "eta": "2026-11-18T11:11:13.387Z",
+   "status": "none",
+   "updated_at": "2026-11-18T15:04:50.632Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-14T05:07:37.272Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "d4a685dc223a": {
+   "id": "d4a685dc223a",
+   "printed_at": "2026-11-15T05:14:34.630Z",
+   "eta": "2026-11-15T11:14:34.630Z",
+   "status": "none",
+   "updated_at": "2026-11-15T07:23:04.450Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-14T05:07:37.272Z",
+   "miss": true,
+   "miss_reason": "after checking, it no longer meets the standard: missing founding-era history on the same power, with a year"
+  },
+  "a0b699b5e370": {
+   "id": "a0b699b5e370",
+   "printed_at": "2026-11-14T05:07:37.272Z",
+   "eta": "2026-11-14T11:07:37.272Z",
+   "status": "not_due",
+   "updated_at": "2026-11-14T06:09:38.379Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "d53281b2eb9d": {
+   "id": "d53281b2eb9d",
+   "printed_at": "2026-11-15T05:14:34.630Z",
+   "eta": "2026-11-15T11:14:34.630Z",
+   "status": "published",
+   "updated_at": "2026-11-15T09:36:30.771Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-14T05:07:37.272Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "published_at": "2026-11-15T08:53:56.231Z",
+   "checked_at": "2026-11-15T08:53:56.231Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-15T09:36:30.771Z"
+  },
+  "154e20e9b073": {
+   "id": "154e20e9b073",
+   "printed_at": "2026-11-15T05:14:34.630Z",
+   "eta": "2026-11-15T11:14:34.630Z",
+   "status": "published",
+   "updated_at": "2026-11-15T07:36:44.980Z",
+   "attempts": 1,
+   "published_at": "2026-11-15T06:58:09.114Z",
+   "checked_at": "2026-11-15T06:58:09.114Z",
+   "body_hash": "7933b510b745beae",
+   "second_read_at": "2026-11-15T07:36:44.980Z"
+  },
+  "476ee356b7a1": {
+   "id": "476ee356b7a1",
+   "printed_at": "2026-11-15T05:14:34.630Z",
+   "eta": "2026-11-15T11:14:34.630Z",
+   "status": "none",
+   "updated_at": "2026-11-15T07:23:04.504Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "c1c137d32fa4": {
+   "id": "c1c137d32fa4",
+   "printed_at": "2026-11-16T05:31:51.839Z",
+   "eta": "2026-11-16T11:31:51.839Z",
+   "status": "not_due",
+   "updated_at": "2026-11-16T07:07:04.323Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "e75a00de74ad": {
+   "id": "e75a00de74ad",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "none",
+   "updated_at": "2026-11-19T12:06:12.776Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-17T05:26:29.744Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "8b14059bde97": {
+   "id": "8b14059bde97",
+   "printed_at": "2026-11-17T05:26:29.744Z",
+   "eta": "2026-11-17T11:26:29.744Z",
+   "status": "not_due",
+   "updated_at": "2026-11-17T06:57:08.367Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "34998c918f26": {
+   "id": "34998c918f26",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "none",
+   "updated_at": "2026-11-19T12:06:12.776Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-17T05:26:29.744Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "4808f4fae81f": {
+   "id": "4808f4fae81f",
+   "printed_at": "2026-11-17T05:26:29.744Z",
+   "eta": "2026-11-17T11:26:29.744Z",
+   "status": "none",
+   "updated_at": "2026-11-17T06:57:08.367Z",
+   "attempts": 1
+  },
+  "c722fb6cb8b7": {
+   "id": "c722fb6cb8b7",
+   "printed_at": "2026-11-17T05:26:29.744Z",
+   "eta": "2026-11-17T11:26:29.744Z",
+   "status": "none",
+   "updated_at": "2026-11-17T12:24:31.591Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "d9717689dca4": {
+   "id": "d9717689dca4",
+   "printed_at": "2026-11-17T05:26:29.744Z",
+   "eta": "2026-11-17T11:26:29.744Z",
+   "status": "not_due",
+   "updated_at": "2026-11-17T06:57:08.367Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "7878a408c61a": {
+   "id": "7878a408c61a",
+   "printed_at": "2026-11-18T05:11:13.387Z",
+   "eta": "2026-11-18T11:11:13.387Z",
+   "status": "none",
+   "updated_at": "2026-11-18T07:30:15.836Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "9256b4e39fc5": {
+   "id": "9256b4e39fc5",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "none",
+   "updated_at": "2026-11-20T12:07:21.846Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-18T05:11:13.387Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "61e0ba2273e8": {
+   "id": "61e0ba2273e8",
+   "printed_at": "2026-11-18T05:11:13.387Z",
+   "eta": "2026-11-18T11:11:13.387Z",
+   "status": "not_due",
+   "updated_at": "2026-11-18T07:30:15.361Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "d84fe076c832": {
+   "id": "d84fe076c832",
+   "printed_at": "2026-11-18T05:11:13.387Z",
+   "eta": "2026-11-18T11:11:13.387Z",
+   "status": "none",
+   "updated_at": "2026-11-18T07:30:15.877Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "6632a0211374": {
+   "id": "6632a0211374",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "none",
+   "updated_at": "2026-11-19T12:06:12.776Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "8036be305034": {
+   "id": "8036be305034",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "published",
+   "updated_at": "2026-11-19T08:07:19.547Z",
+   "attempts": 1,
+   "published_at": "2026-11-19T07:31:36.366Z",
+   "checked_at": "2026-11-19T07:23:23.764Z",
+   "body_hash": "a11de4a050e703d3",
+   "second_read_at": "2026-11-19T08:07:19.547Z"
+  },
+  "e6ec68adc6a8": {
+   "id": "e6ec68adc6a8",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "none",
+   "updated_at": "2026-11-22T07:26:07.964Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-19T05:12:01.222Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "a7afad5f0441": {
+   "id": "a7afad5f0441",
+   "printed_at": "2026-11-21T05:13:50.474Z",
+   "eta": "2026-11-21T11:13:50.474Z",
+   "status": "none",
+   "updated_at": "2026-11-21T07:29:53.966Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-19T05:12:01.222Z",
+   "miss": true,
+   "miss_reason": "no article: the act is only in our headline or summary, which are not evidence (ruling 4)"
+  },
+  "e4011f2f6204": {
+   "id": "e4011f2f6204",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "published",
+   "updated_at": "2026-11-19T08:08:15.248Z",
+   "attempts": 1,
+   "published_at": "2026-11-19T07:31:36.366Z",
+   "checked_at": "2026-11-19T07:23:54.608Z",
+   "body_hash": "a20bdb6aeea3507b",
+   "second_read_at": "2026-11-19T08:08:15.248Z"
+  },
+  "2e3da9a94c77": {
+   "id": "2e3da9a94c77",
+   "printed_at": "2026-11-19T05:12:01.222Z",
+   "eta": "2026-11-19T11:12:01.222Z",
+   "status": "none",
+   "updated_at": "2026-11-19T12:06:12.776Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "45f5dbf7117c": {
+   "id": "45f5dbf7117c",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "published",
+   "updated_at": "2026-11-22T07:57:47.431Z",
+   "attempts": 1,
+   "reopened_from": "2026-11-20T05:15:30.297Z",
+   "published_at": "2026-11-22T07:22:28.143Z",
+   "checked_at": "2026-11-22T07:22:28.143Z",
+   "body_hash": "b8cba22deef1d86f",
+   "second_read_at": "2026-11-22T07:57:47.431Z"
+  },
+  "1b5ecac239cf": {
+   "id": "1b5ecac239cf",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "not_due",
+   "updated_at": "2026-11-20T07:38:11.009Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "c44a12a1d6ea": {
+   "id": "c44a12a1d6ea",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "published",
+   "updated_at": "2026-11-20T08:16:32.771Z",
+   "attempts": 1,
+   "published_at": "2026-11-20T07:38:11.009Z",
+   "checked_at": "2026-11-20T07:31:44.059Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-20T08:16:32.771Z"
+  },
+  "d2673993ff9f": {
+   "id": "d2673993ff9f",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "not_due",
+   "updated_at": "2026-11-20T07:38:11.009Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "358694980b1b": {
+   "id": "358694980b1b",
+   "printed_at": "2026-11-21T05:13:50.474Z",
+   "eta": "2026-11-21T11:13:50.474Z",
+   "status": "none",
+   "updated_at": "2026-11-21T07:29:53.993Z",
+   "attempts": 2,
+   "reopened_from": "2026-11-20T05:15:30.297Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "6743deb316de": {
+   "id": "6743deb316de",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "published",
+   "updated_at": "2026-11-20T08:18:23.896Z",
+   "attempts": 1,
+   "published_at": "2026-11-20T07:38:11.009Z",
+   "checked_at": "2026-11-20T07:32:44.250Z",
+   "body_hash": "6c2a62eb5795b32d",
+   "fixed_before_live": 1,
+   "second_read_at": "2026-11-20T08:18:23.896Z"
+  },
+  "b28a72a8f987": {
+   "id": "b28a72a8f987",
+   "printed_at": "2026-11-20T05:15:30.297Z",
+   "eta": "2026-11-20T11:15:30.297Z",
+   "status": "none",
+   "updated_at": "2026-11-20T12:07:21.846Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "fa5d93ad733b": {
+   "id": "fa5d93ad733b",
+   "printed_at": "2026-11-21T05:13:50.474Z",
+   "eta": "2026-11-21T11:13:50.474Z",
+   "status": "not_due",
+   "updated_at": "2026-11-21T07:20:30.505Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "3f0d805a6a78": {
+   "id": "3f0d805a6a78",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "none",
+   "updated_at": "2026-11-22T11:54:15.374Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-21T05:13:50.474Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "7eeb68c5b0fd": {
+   "id": "7eeb68c5b0fd",
+   "printed_at": "2026-11-21T05:13:50.474Z",
+   "eta": "2026-11-21T11:13:50.474Z",
+   "status": "not_due",
+   "updated_at": "2026-11-21T07:20:30.505Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "fc55fa9ea610": {
+   "id": "fc55fa9ea610",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "published",
+   "updated_at": "2026-11-22T07:58:19.820Z",
+   "attempts": 1,
+   "published_at": "2026-11-22T07:22:28.154Z",
+   "checked_at": "2026-11-22T07:22:28.154Z",
+   "body_hash": "5a3f89f6df32ff2d",
+   "second_read_at": "2026-11-22T07:58:19.820Z"
+  },
+  "d447a1ee5b21": {
+   "id": "d447a1ee5b21",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "not_due",
+   "updated_at": "2026-11-22T07:22:27.997Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "c8a8b014938f": {
+   "id": "c8a8b014938f",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "published",
+   "updated_at": "2026-11-22T07:59:11.745Z",
+   "attempts": 1,
+   "published_at": "2026-11-22T07:22:28.175Z",
+   "checked_at": "2026-11-22T07:22:28.175Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-11-22T07:59:11.745Z"
+  },
+  "aec77ff137b0": {
+   "id": "aec77ff137b0",
+   "printed_at": "2026-11-22T05:03:45.743Z",
+   "eta": "2026-11-22T11:03:45.743Z",
+   "status": "none",
+   "updated_at": "2026-11-22T07:26:07.975Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no article: the act is only in our headline or summary, which are not evidence (ruling 4)"
+  },
+  "e1fc5c90c3f6": {
+   "id": "e1fc5c90c3f6",
+   "printed_at": "2026-11-23T05:04:13.039Z",
+   "eta": "2026-11-23T11:04:13.039Z",
+   "status": "none",
+   "updated_at": "2026-11-23T11:13:25.650Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "831f6026da97": {
+   "id": "831f6026da97",
+   "printed_at": "2026-11-25T04:57:21.089Z",
+   "eta": "2026-11-25T10:57:21.089Z",
+   "status": "none",
+   "updated_at": "2026-11-25T11:45:31.840Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-24T04:54:00.953Z",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "6bddd9b8510c": {
+   "id": "6bddd9b8510c",
+   "printed_at": "2026-11-28T04:49:36.378Z",
+   "eta": "2026-11-28T10:49:36.378Z",
+   "status": "none",
+   "updated_at": "2026-11-28T10:57:08.700Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-27T05:03:36.042Z",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "f3fe910f319b": {
+   "id": "f3fe910f319b",
+   "printed_at": "2026-11-30T04:36:37.596Z",
+   "eta": "2026-11-30T10:36:37.596Z",
+   "status": "none",
+   "updated_at": "2026-11-30T12:15:11.677Z",
+   "attempts": 0,
+   "reopened_from": "2026-11-27T05:03:36.042Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "e43b4828963f": {
+   "id": "e43b4828963f",
+   "printed_at": "2026-11-29T04:41:10.481Z",
+   "eta": "2026-11-29T10:41:10.481Z",
+   "status": "none",
+   "updated_at": "2026-11-29T10:59:56.485Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "a4730871717c": {
+   "id": "a4730871717c",
+   "printed_at": "2026-11-30T04:36:37.596Z",
+   "eta": "2026-11-30T10:36:37.596Z",
+   "status": "none",
+   "updated_at": "2026-11-30T12:15:11.677Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b1008675c089": {
+   "id": "b1008675c089",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "published",
+   "updated_at": "2026-12-01T08:48:26.276Z",
+   "attempts": 1,
+   "published_at": "2026-12-01T08:03:54.277Z",
+   "checked_at": "2026-12-01T07:39:11.742Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-12-01T08:48:26.276Z"
+  },
+  "46518e27e28d": {
+   "id": "46518e27e28d",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "none",
+   "updated_at": "2026-12-04T11:37:52.260Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-01T05:25:18.399Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "7b7a9096e933": {
+   "id": "7b7a9096e933",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "none",
+   "updated_at": "2026-12-01T08:03:54.726Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "a98f6eddd75b": {
+   "id": "a98f6eddd75b",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "ccea3afb1c63": {
+   "id": "ccea3afb1c63",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "da313c5ce452": {
+   "id": "da313c5ce452",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "published",
+   "updated_at": "2026-12-01T08:49:03.800Z",
+   "attempts": 1,
+   "published_at": "2026-12-01T08:03:54.277Z",
+   "checked_at": "2026-12-01T07:39:44.417Z",
+   "body_hash": "bfe11d71498938a4",
+   "second_read_at": "2026-12-01T08:49:03.800Z"
+  },
+  "ac1ec31793f7": {
+   "id": "ac1ec31793f7",
+   "printed_at": "2026-12-01T05:25:18.399Z",
+   "eta": "2026-12-01T11:25:18.399Z",
+   "status": "not_due",
+   "updated_at": "2026-12-01T08:03:54.277Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "962469a7e265": {
+   "id": "962469a7e265",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "published",
+   "updated_at": "2026-12-04T12:06:53.150Z",
+   "attempts": 1,
+   "reopened_from": "2026-12-03T05:13:40.447Z",
+   "published_at": "2026-12-04T11:30:47.022Z",
+   "checked_at": "2026-12-04T11:30:47.022Z",
+   "body_hash": "5df063565ddf5205",
+   "second_read_at": "2026-12-04T12:06:53.150Z"
+  },
+  "ccdc3e8f7549": {
+   "id": "ccdc3e8f7549",
+   "printed_at": "2026-12-03T05:13:40.447Z",
+   "eta": "2026-12-03T11:13:40.447Z",
+   "status": "none",
+   "updated_at": "2026-12-03T18:58:09.205Z",
+   "attempts": 1,
+   "waiting_reason": "retry skipped: this story already used a retry today ($0.0915); one retry per story per day",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "d4bf399b8ae2": {
+   "id": "d4bf399b8ae2",
+   "printed_at": "2026-12-03T05:13:40.447Z",
+   "eta": "2026-12-03T11:13:40.447Z",
+   "status": "published",
+   "updated_at": "2026-12-03T07:57:03.485Z",
+   "attempts": 1,
+   "published_at": "2026-12-03T07:21:21.603Z",
+   "checked_at": "2026-12-03T07:14:31.519Z",
+   "body_hash": "246fe7239cf43da9",
+   "second_read_at": "2026-12-03T07:57:03.485Z"
+  },
+  "ac69801b569b": {
+   "id": "ac69801b569b",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T12:06:16.095Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-03T05:13:40.447Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "420501061511": {
+   "id": "420501061511",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "none",
+   "updated_at": "2026-12-05T12:31:16.207Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-03T05:13:40.447Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "f2c05b056c4f": {
+   "id": "f2c05b056c4f",
+   "printed_at": "2026-12-03T05:13:40.447Z",
+   "eta": "2026-12-03T11:13:40.447Z",
+   "status": "not_due",
+   "updated_at": "2026-12-03T07:21:21.603Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "edfa65f8c1d3": {
+   "id": "edfa65f8c1d3",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "none",
+   "updated_at": "2026-12-06T08:06:08.985Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-04T09:03:35.862Z",
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "e97ad5d2b781": {
+   "id": "e97ad5d2b781",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "not_due",
+   "updated_at": "2026-12-04T11:30:46.875Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "5d4c0c486998": {
+   "id": "5d4c0c486998",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "none",
+   "updated_at": "2026-12-04T16:42:29.286Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "ddaa7a1e4d56": {
+   "id": "ddaa7a1e4d56",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "none",
+   "updated_at": "2026-12-04T11:30:47.039Z",
+   "attempts": 1
+  },
+  "87c559a7a04f": {
+   "id": "87c559a7a04f",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "none",
+   "updated_at": "2026-12-06T12:29:03.481Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-04T09:03:35.862Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "c988b836e622": {
+   "id": "c988b836e622",
+   "printed_at": "2026-12-04T09:03:35.862Z",
+   "eta": "2026-12-04T15:03:35.862Z",
+   "status": "none",
+   "updated_at": "2026-12-04T11:37:52.344Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "\"Nominations Sent to the Senate\" is a congress in the lexicon, not a president"
+  },
+  "ca54ecec0a8b": {
+   "id": "ca54ecec0a8b",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "published",
+   "updated_at": "2026-12-11T07:43:58.032Z",
+   "attempts": 1,
+   "published_at": "2026-12-08T07:51:40.722Z",
+   "checked_at": "2026-12-08T07:29:47.337Z",
+   "body_hash": "c1b8954e3be0de0e",
+   "restored_at": "2026-12-08T09:09:27.407Z",
+   "second_read_at": "2026-12-08T09:51:43.263Z"
+  },
+  "22bd6d18c9d7": {
+   "id": "22bd6d18c9d7",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "none",
+   "updated_at": "2026-12-05T12:31:16.207Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "8ce5d23c8896": {
+   "id": "8ce5d23c8896",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "not_due",
+   "updated_at": "2026-12-05T07:37:11.100Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "edc853480144": {
+   "id": "edc853480144",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T12:06:16.095Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-05T05:17:11.839Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "39eb13f3d00d": {
+   "id": "39eb13f3d00d",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "published",
+   "updated_at": "2026-12-05T08:17:00.088Z",
+   "attempts": 1,
+   "published_at": "2026-12-05T07:37:11.100Z",
+   "checked_at": "2026-12-05T07:32:15.370Z",
+   "body_hash": "1313d0975edd2b4f",
+   "second_read_at": "2026-12-05T08:17:00.088Z"
+  },
+  "1fbf0711b1bd": {
+   "id": "1fbf0711b1bd",
+   "printed_at": "2026-12-05T05:17:11.839Z",
+   "eta": "2026-12-05T11:17:11.839Z",
+   "status": "none",
+   "updated_at": "2026-12-05T07:37:13.221Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: S3 describes shooting during altercation, not detain/deport/raid as defined for immigration-enforce"
+  },
+  "57169443aa6a": {
+   "id": "57169443aa6a",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "not_due",
+   "updated_at": "2026-12-06T07:20:47.976Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "dd45ba0e43de": {
+   "id": "dd45ba0e43de",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "not_due",
+   "updated_at": "2026-12-06T07:20:47.976Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "7ff58e8b6159": {
+   "id": "7ff58e8b6159",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "not_due",
+   "updated_at": "2026-12-06T07:20:47.976Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "939ad7b57b92": {
+   "id": "939ad7b57b92",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "not_due",
+   "updated_at": "2026-12-06T07:20:47.976Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "e5159a8a9f13": {
+   "id": "e5159a8a9f13",
+   "printed_at": "2026-12-06T05:10:12.972Z",
+   "eta": "2026-12-06T11:10:12.972Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T07:08:13.887Z",
+   "attempts": 2,
+   "published_at": "2026-12-06T07:23:46.875Z",
+   "checked_at": "2026-12-06T07:23:46.875Z",
+   "body_hash": "4899d57cb5a9e135",
+   "second_read_at": "2026-12-06T08:06:55.187Z",
+   "withdrawn_at": "2026-12-08T07:08:13.887Z"
+  },
+  "cfed8d62455d": {
+   "id": "cfed8d62455d",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "none",
+   "updated_at": "2026-12-08T08:57:43.807Z",
+   "attempts": 2,
+   "reopened_from": "2026-12-07T05:07:49.254Z",
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: S8 only states length of service; no campaign act shown; power: retirement announcement is not a voter-qualification act; clause: clause governs electi"
+  },
+  "4617e86e5b92": {
+   "id": "4617e86e5b92",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T12:06:16.095Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b0d6b7fee8b5": {
+   "id": "b0d6b7fee8b5",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T12:06:16.095Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "61fb03dadab9": {
+   "id": "61fb03dadab9",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "published",
+   "updated_at": "2026-12-07T07:55:02.603Z",
+   "attempts": 1,
+   "published_at": "2026-12-07T07:23:32.482Z",
+   "checked_at": "2026-12-07T07:18:31.499Z",
+   "body_hash": "39cb1ada9b638189",
+   "fixed_before_live": 1,
+   "second_read_at": "2026-12-07T07:55:02.603Z"
+  },
+  "e7ca3c801130": {
+   "id": "e7ca3c801130",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T07:23:33.184Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "d1f23401f0b3": {
+   "id": "d1f23401f0b3",
+   "printed_at": "2026-12-07T05:07:49.254Z",
+   "eta": "2026-12-07T11:07:49.254Z",
+   "status": "none",
+   "updated_at": "2026-12-07T12:06:16.095Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b9e911542d74": {
+   "id": "b9e911542d74",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "none",
+   "updated_at": "2026-12-10T16:37:24.845Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-08T05:13:13.064Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "4d16e56e76b2": {
+   "id": "4d16e56e76b2",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "none",
+   "updated_at": "2026-12-08T07:53:38.275Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: action: no row in the actor-to-clause map for a federal-court doing \"enforce\""
+  },
+  "6aa1db2e32b3": {
+   "id": "6aa1db2e32b3",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "not_due",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "73409300fa76": {
+   "id": "73409300fa76",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "none",
+   "updated_at": "2026-12-09T11:51:16.242Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-08T05:13:13.064Z",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "f4922a269317": {
+   "id": "f4922a269317",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "not_due",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "140d017ae7d1": {
+   "id": "140d017ae7d1",
+   "printed_at": "2026-12-08T05:13:13.064Z",
+   "eta": "2026-12-08T11:13:13.064Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-08T07:51:40.722Z",
+   "attempts": 1,
+   "published_at": "2026-12-08T07:51:40.722Z",
+   "checked_at": "2026-12-08T07:30:03.015Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "withdrawn_at": "2026-12-08T07:51:40.722Z"
+  },
+  "d5c32d127cd8": {
+   "id": "d5c32d127cd8",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-08T05:13:13.064Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "04639229c661": {
+   "id": "04639229c661",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "published",
+   "updated_at": "2026-12-09T16:14:45.054Z",
+   "attempts": 1,
+   "published_at": "2026-12-09T12:06:26.233Z",
+   "checked_at": "2026-12-09T07:37:33.287Z",
+   "body_hash": "5bdb8ceac01e1bbf",
+   "second_read_at": "2026-12-09T16:14:45.054Z"
+  },
+  "ea37f41d5252": {
+   "id": "ea37f41d5252",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "published",
+   "updated_at": "2026-12-09T16:15:17.459Z",
+   "attempts": 1,
+   "published_at": "2026-12-09T12:06:26.233Z",
+   "checked_at": "2026-12-09T07:37:58.314Z",
+   "body_hash": "d6ffa8845cd67d39",
+   "second_read_at": "2026-12-09T16:15:17.459Z"
+  },
+  "31890fcb94d9": {
+   "id": "31890fcb94d9",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "published",
+   "updated_at": "2026-12-09T16:15:55.417Z",
+   "attempts": 1,
+   "published_at": "2026-12-09T12:06:26.233Z",
+   "checked_at": "2026-12-09T07:38:45.688Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2026-12-09T16:15:55.417Z"
+  },
+  "ca4800ecea1e": {
+   "id": "ca4800ecea1e",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "none",
+   "updated_at": "2026-12-09T11:51:16.242Z",
+   "attempts": 0,
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "696d91cfb696": {
+   "id": "696d91cfb696",
+   "printed_at": "2026-12-09T05:14:03.411Z",
+   "eta": "2026-12-09T11:14:03.411Z",
+   "status": "none",
+   "updated_at": "2026-12-09T11:51:16.242Z",
+   "attempts": 0,
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "811072c32742": {
+   "id": "811072c32742",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "published",
+   "updated_at": "2026-12-10T08:51:57.215Z",
+   "attempts": 1,
+   "published_at": "2026-12-10T07:47:54.014Z",
+   "checked_at": "2026-12-10T07:28:03.012Z",
+   "body_hash": "e3b0c44298fc1c14",
+   "fixed_before_live": 1,
+   "second_read_at": "2026-12-10T08:51:57.215Z"
+  },
+  "9f4c39678bc6": {
+   "id": "9f4c39678bc6",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "none",
+   "updated_at": "2026-12-10T16:37:24.845Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "fff34ed644bf": {
+   "id": "fff34ed644bf",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "none",
+   "updated_at": "2026-12-10T07:47:54.465Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: power: no founding fact for the chosen power (congress-investigate) is in the worksheet; choose a power that has one listed, and use a fact listed under it"
+  },
+  "2f183d4f5548": {
+   "id": "2f183d4f5548",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
+   "attempts": 0,
+   "reopened_from": "2026-12-10T05:12:11.028Z",
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "b9e7a1a979e6": {
+   "id": "b9e7a1a979e6",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "not_due",
+   "updated_at": "2026-12-10T07:47:54.014Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "bad25826f16a": {
+   "id": "bad25826f16a",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "none",
+   "updated_at": "2026-12-10T07:47:54.504Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the worksheet could not be made correct: clause: White House staff (press secretary, chief of staff, aides) are hired under 3 U.S.C. 105, not the Appointments Clause; the Senate has no role"
+  },
+  "58e43f43b56e": {
+   "id": "58e43f43b56e",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "not_due",
+   "updated_at": "2026-12-10T07:47:54.014Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "23ca251c975e": {
+   "id": "23ca251c975e",
+   "printed_at": "2026-12-10T05:12:11.028Z",
+   "eta": "2026-12-10T11:12:11.028Z",
+   "status": "not_due",
+   "updated_at": "2026-12-10T07:47:54.014Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "276d60572783": {
+   "id": "276d60572783",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T08:35:56.785Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:24:33.404Z",
+   "body_hash": "dd132eb417fad286",
+   "second_read_at": "2026-12-11T08:35:56.785Z"
+  },
+  "fc811f4c75a1": {
+   "id": "fc811f4c75a1",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T08:37:03.244Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:24:54.877Z",
+   "body_hash": "eeea24345ce87a14",
+   "second_read_at": "2026-12-11T08:37:03.244Z"
+  },
+  "90fe2d60eac0": {
+   "id": "90fe2d60eac0",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "not_due",
+   "updated_at": "2026-12-11T07:43:16.201Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "3302cc59fea8": {
+   "id": "3302cc59fea8",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "none",
+   "updated_at": "2026-12-11T11:26:14.482Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
+  },
+  "f768eb5ceff4": {
+   "id": "f768eb5ceff4",
+   "printed_at": "2026-12-11T05:09:53.884Z",
+   "eta": "2026-12-11T11:09:53.884Z",
+   "status": "published",
+   "updated_at": "2026-12-11T08:37:24.455Z",
+   "attempts": 1,
+   "published_at": "2026-12-11T07:43:16.201Z",
+   "checked_at": "2026-12-11T07:25:10.687Z",
+   "body_hash": "bb1b34c916fdcc77",
+   "second_read_at": "2026-12-11T08:37:24.455Z"
+  }
+ }
+}
