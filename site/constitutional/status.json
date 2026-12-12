@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-12T10:25:43.120Z",
+ "updated_at": "2026-12-12T13:41:03.294Z",
  "edition": "2026-12-12T04:29:19.748Z",
  "stories": {
   "3a460b943ed5": {
@@ -2096,11 +2096,13 @@
    "id": "2f183d4f5548",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "coming",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "status": "none",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 0,
    "reopened_from": "2026-12-10T05:12:11.028Z",
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "b9e7a1a979e6": {
    "id": "b9e7a1a979e6",
@@ -2155,13 +2157,14 @@
    "id": "fc811f4c75a1",
    "printed_at": "2026-12-11T05:09:53.884Z",
    "eta": "2026-12-11T11:09:53.884Z",
-   "status": "published",
-   "updated_at": "2026-12-11T08:37:03.244Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-12T12:54:40.000Z",
    "attempts": 1,
    "published_at": "2026-12-11T07:43:16.201Z",
    "checked_at": "2026-12-11T07:24:54.877Z",
    "body_hash": "eeea24345ce87a14",
-   "second_read_at": "2026-12-11T08:37:03.244Z"
+   "second_read_at": "2026-12-11T08:37:03.244Z",
+   "withdrawn_at": "2026-12-12T12:54:40.000Z"
   },
   "90fe2d60eac0": {
    "id": "90fe2d60eac0",
@@ -2199,19 +2202,23 @@
    "id": "2244d0d6e62e",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "coming",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "status": "none",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "8785e206f90f": {
    "id": "8785e206f90f",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "coming",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "status": "none",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "c9f82c3cab18": {
    "id": "c9f82c3cab18",
@@ -2236,58 +2243,64 @@
    "id": "48709c7e4a76",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "published",
-   "updated_at": "2026-12-12T08:43:24.777Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:02.783Z",
    "body_hash": "1088847c57569807",
-   "second_read_at": "2026-12-12T08:43:24.777Z"
+   "second_read_at": "2026-12-12T08:43:24.777Z",
+   "withdrawn_at": "2026-12-12T13:41:03.294Z"
   },
   "2efea3b6ef22": {
    "id": "2efea3b6ef22",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "published",
-   "updated_at": "2026-12-12T08:44:11.515Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:33.587Z",
    "body_hash": "3298d19ac3ffb724",
-   "second_read_at": "2026-12-12T08:44:11.515Z"
+   "second_read_at": "2026-12-12T08:44:11.515Z",
+   "withdrawn_at": "2026-12-12T13:41:03.294Z"
   },
   "9da82e9f927f": {
    "id": "9da82e9f927f",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "coming",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "status": "none",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "dfc1648dd40d": {
    "id": "dfc1648dd40d",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "published",
-   "updated_at": "2026-12-12T08:45:00.663Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:57.791Z",
    "body_hash": "6730ea47a9497180",
-   "second_read_at": "2026-12-12T08:45:00.663Z"
+   "second_read_at": "2026-12-12T08:45:00.663Z",
+   "withdrawn_at": "2026-12-12T13:41:03.294Z"
   },
   "6a1b9217b9f7": {
    "id": "6a1b9217b9f7",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
-   "status": "published",
-   "updated_at": "2026-12-12T08:45:35.255Z",
+   "status": "withdrawn",
+   "updated_at": "2026-12-12T13:41:03.294Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:28:19.220Z",
    "body_hash": "5c1e26f2660325e1",
-   "second_read_at": "2026-12-12T08:45:35.255Z"
+   "second_read_at": "2026-12-12T08:45:35.255Z",
+   "withdrawn_at": "2026-12-12T13:41:03.294Z"
   }
  }
 }
