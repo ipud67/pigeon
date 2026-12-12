@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-12T07:55:04.701Z",
+ "updated_at": "2026-12-12T08:42:57.664Z",
  "edition": "2026-12-12T04:29:19.748Z",
  "stories": {
   "3a460b943ed5": {
@@ -2237,22 +2237,24 @@
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
    "status": "published",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "updated_at": "2026-12-12T08:43:24.777Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:02.783Z",
-   "body_hash": "1088847c57569807"
+   "body_hash": "1088847c57569807",
+   "second_read_at": "2026-12-12T08:43:24.777Z"
   },
   "2efea3b6ef22": {
    "id": "2efea3b6ef22",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
    "status": "published",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "updated_at": "2026-12-12T08:44:11.515Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:33.587Z",
-   "body_hash": "3298d19ac3ffb724"
+   "body_hash": "3298d19ac3ffb724",
+   "second_read_at": "2026-12-12T08:44:11.515Z"
   },
   "9da82e9f927f": {
    "id": "9da82e9f927f",
@@ -2268,22 +2270,24 @@
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
    "status": "published",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "updated_at": "2026-12-12T08:45:00.663Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:27:57.791Z",
-   "body_hash": "6730ea47a9497180"
+   "body_hash": "6730ea47a9497180",
+   "second_read_at": "2026-12-12T08:45:00.663Z"
   },
   "6a1b9217b9f7": {
    "id": "6a1b9217b9f7",
    "printed_at": "2026-12-12T05:14:10.206Z",
    "eta": "2026-12-12T11:14:10.206Z",
    "status": "published",
-   "updated_at": "2026-12-12T07:55:04.701Z",
+   "updated_at": "2026-12-12T08:45:35.255Z",
    "attempts": 1,
    "published_at": "2026-12-12T07:55:04.701Z",
    "checked_at": "2026-12-12T07:28:19.220Z",
-   "body_hash": "5c1e26f2660325e1"
+   "body_hash": "5c1e26f2660325e1",
+   "second_read_at": "2026-12-12T08:45:35.255Z"
   }
  }
 }
