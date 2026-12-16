@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-16T07:30:56.743Z",
+ "updated_at": "2026-12-16T08:16:09.621Z",
  "edition": "2026-12-16T04:29:21.718Z",
  "stories": {
   "3a460b943ed5": {
@@ -2474,11 +2474,12 @@
    "printed_at": "2026-12-16T05:25:33.124Z",
    "eta": "2026-12-16T11:25:33.124Z",
    "status": "published",
-   "updated_at": "2026-12-16T07:30:56.743Z",
+   "updated_at": "2026-12-16T08:16:45.755Z",
    "attempts": 1,
    "published_at": "2026-12-16T07:30:56.743Z",
    "checked_at": "2026-12-16T07:23:24.540Z",
-   "body_hash": "449c76a6045b21e3"
+   "body_hash": "449c76a6045b21e3",
+   "second_read_at": "2026-12-16T08:16:45.755Z"
   },
   "49405663ea02": {
    "id": "49405663ea02",
