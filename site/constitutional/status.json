@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-16T10:15:44.106Z",
+ "updated_at": "2026-12-16T11:25:50.345Z",
  "edition": "2026-12-16T04:29:21.718Z",
  "stories": {
   "3a460b943ed5": {
@@ -2446,10 +2446,12 @@
    "id": "35c21d65ccf5",
    "printed_at": "2026-12-16T05:25:33.124Z",
    "eta": "2026-12-16T11:25:33.124Z",
-   "status": "coming",
-   "updated_at": "2026-12-16T07:30:56.743Z",
+   "status": "none",
+   "updated_at": "2026-12-16T11:25:50.345Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "4f2b4006c252": {
    "id": "4f2b4006c252",
@@ -2464,10 +2466,12 @@
    "id": "e434d48fb7cb",
    "printed_at": "2026-12-16T05:25:33.124Z",
    "eta": "2026-12-16T11:25:33.124Z",
-   "status": "coming",
-   "updated_at": "2026-12-16T07:30:56.743Z",
+   "status": "none",
+   "updated_at": "2026-12-16T11:25:50.345Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "c188ae68a364": {
    "id": "c188ae68a364",
