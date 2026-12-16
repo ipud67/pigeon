@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-15T17:00:49.980Z",
- "edition": "2026-12-15T04:26:06.265Z",
+ "updated_at": "2026-12-16T07:30:56.743Z",
+ "edition": "2026-12-16T04:29:21.718Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -2441,6 +2441,63 @@
    "updated_at": "2026-12-15T10:17:46.142Z",
    "attempts": 1,
    "not_due_reason": "no row in the actor-to-clause map for a president doing \"appropriate\""
+  },
+  "35c21d65ccf5": {
+   "id": "35c21d65ccf5",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "coming",
+   "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "4f2b4006c252": {
+   "id": "4f2b4006c252",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "not_due",
+   "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "e434d48fb7cb": {
+   "id": "e434d48fb7cb",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "coming",
+   "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "c188ae68a364": {
+   "id": "c188ae68a364",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "published",
+   "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 1,
+   "published_at": "2026-12-16T07:30:56.743Z",
+   "checked_at": "2026-12-16T07:23:24.540Z",
+   "body_hash": "449c76a6045b21e3"
+  },
+  "49405663ea02": {
+   "id": "49405663ea02",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "none",
+   "updated_at": "2026-12-16T07:31:44.319Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "227c4987bcad": {
+   "id": "227c4987bcad",
+   "printed_at": "2026-12-16T05:25:33.124Z",
+   "eta": "2026-12-16T11:25:33.124Z",
+   "status": "not_due",
+   "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
   }
  }
 }
