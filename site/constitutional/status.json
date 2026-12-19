@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-19T07:26:19.072Z",
+ "updated_at": "2026-12-19T08:28:19.688Z",
  "edition": "2026-12-19T04:26:12.861Z",
  "stories": {
   "3a460b943ed5": {
@@ -2492,7 +2492,8 @@
    "status": "coming",
    "updated_at": "2026-12-19T07:29:25.005Z",
    "attempts": 1,
-   "reopened_from": "2026-12-16T05:25:33.124Z"
+   "reopened_from": "2026-12-16T05:25:33.124Z",
+   "waiting_reason": "retry skipped: this story already used a retry today ($0.0967); one retry per story per day"
   },
   "227c4987bcad": {
    "id": "227c4987bcad",
