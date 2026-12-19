@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-19T10:52:43.154Z",
+ "updated_at": "2026-12-19T11:52:12.000Z",
  "edition": "2026-12-19T04:26:12.861Z",
  "stories": {
   "3a460b943ed5": {
@@ -2489,11 +2489,13 @@
    "id": "49405663ea02",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:29:25.005Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 1,
    "reopened_from": "2026-12-16T05:25:33.124Z",
-   "waiting_reason": "retry skipped: this story already used a retry today ($0.0967); one retry per story per day"
+   "waiting_reason": "retry skipped: this story already used a retry today ($0.0967); one retry per story per day",
+   "miss": true,
+   "miss_reason": "did not pass the checks within 6 hours of print"
   },
   "227c4987bcad": {
    "id": "227c4987bcad",
@@ -2508,19 +2510,23 @@
    "id": "8b1192006184",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:18:21.389Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "3b0fac9a2363": {
    "id": "3b0fac9a2363",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:18:21.389Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "c1f0aee2ddf9": {
    "id": "c1f0aee2ddf9",
@@ -2536,19 +2542,23 @@
    "id": "32fb9d5067db",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:18:21.389Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "2658366300a4": {
    "id": "2658366300a4",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:18:21.389Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "5bab991cdf9e": {
    "id": "5bab991cdf9e",
@@ -2573,10 +2583,12 @@
    "id": "7136e302c8a0",
    "printed_at": "2026-12-19T05:09:32.217Z",
    "eta": "2026-12-19T11:09:32.217Z",
-   "status": "coming",
-   "updated_at": "2026-12-19T07:18:21.389Z",
+   "status": "none",
+   "updated_at": "2026-12-19T11:52:12.000Z",
    "attempts": 0,
-   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
+   "miss": true,
+   "miss_reason": "only one outlet carried this event, so it was not written (ruling 4)"
   },
   "553d5b32f99e": {
    "id": "553d5b32f99e",
