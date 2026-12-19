@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-19T02:34:13.255Z",
- "edition": "2026-12-16T04:29:21.718Z",
+ "updated_at": "2026-12-19T07:18:21.389Z",
+ "edition": "2026-12-19T04:26:12.861Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -2487,13 +2487,12 @@
   },
   "49405663ea02": {
    "id": "49405663ea02",
-   "printed_at": "2026-12-16T05:25:33.124Z",
-   "eta": "2026-12-16T11:25:33.124Z",
-   "status": "none",
-   "updated_at": "2026-12-16T07:31:44.319Z",
-   "attempts": 2,
-   "miss": true,
-   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:23.920Z",
+   "attempts": 1,
+   "reopened_from": "2026-12-16T05:25:33.124Z"
   },
   "227c4987bcad": {
    "id": "227c4987bcad",
@@ -2501,6 +2500,89 @@
    "eta": "2026-12-16T11:25:33.124Z",
    "status": "not_due",
    "updated_at": "2026-12-16T07:30:56.743Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "8b1192006184": {
+   "id": "8b1192006184",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "3b0fac9a2363": {
+   "id": "3b0fac9a2363",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "c1f0aee2ddf9": {
+   "id": "c1f0aee2ddf9",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "none",
+   "updated_at": "2026-12-19T07:18:23.945Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the act is reported only in our headline, not in the article (ruling 4)"
+  },
+  "32fb9d5067db": {
+   "id": "32fb9d5067db",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "2658366300a4": {
+   "id": "2658366300a4",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "5bab991cdf9e": {
+   "id": "5bab991cdf9e",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "not_due",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "37ed48d324a4": {
+   "id": "37ed48d324a4",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "none",
+   "updated_at": "2026-12-19T07:18:23.981Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "7136e302c8a0": {
+   "id": "7136e302c8a0",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "coming",
+   "updated_at": "2026-12-19T07:18:21.389Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "553d5b32f99e": {
+   "id": "553d5b32f99e",
+   "printed_at": "2026-12-19T05:09:32.217Z",
+   "eta": "2026-12-19T11:09:32.217Z",
+   "status": "not_due",
+   "updated_at": "2026-12-19T07:18:21.389Z",
    "attempts": 1,
    "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
   }
