@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-26T02:37:02.055Z",
- "edition": "2026-12-23T04:23:28.434Z",
+ "updated_at": "2026-12-26T06:32:07.807Z",
+ "edition": "2026-12-26T04:21:07.423Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -2690,6 +2690,46 @@
    "updated_at": "2026-12-23T06:55:57.140Z",
    "attempts": 1,
    "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "fd4d91fde7e6": {
+   "id": "fd4d91fde7e6",
+   "printed_at": "2026-12-26T05:01:11.354Z",
+   "eta": "2026-12-26T11:01:11.354Z",
+   "status": "published",
+   "updated_at": "2026-12-26T06:32:07.807Z",
+   "attempts": 1,
+   "published_at": "2026-12-26T06:32:07.807Z",
+   "checked_at": "2026-12-26T06:28:24.526Z",
+   "body_hash": "9139232b2b0c1b45"
+  },
+  "852a0bec67f2": {
+   "id": "852a0bec67f2",
+   "printed_at": "2026-12-26T05:01:11.354Z",
+   "eta": "2026-12-26T11:01:11.354Z",
+   "status": "not_due",
+   "updated_at": "2026-12-26T06:32:07.807Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "73b5f83aca1b": {
+   "id": "73b5f83aca1b",
+   "printed_at": "2026-12-26T05:01:11.354Z",
+   "eta": "2026-12-26T11:01:11.354Z",
+   "status": "none",
+   "updated_at": "2026-12-26T06:32:08.237Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+  },
+  "93e0a6301865": {
+   "id": "93e0a6301865",
+   "printed_at": "2026-12-26T05:01:11.354Z",
+   "eta": "2026-12-26T11:01:11.354Z",
+   "status": "none",
+   "updated_at": "2026-12-26T06:32:08.248Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "the act is reported only in our headline, not in the article (ruling 4)"
   }
  }
 }
