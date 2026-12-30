@@ -1,7 +1,7 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-30T00:24:07.404Z",
- "edition": "2026-12-26T04:21:07.423Z",
+ "updated_at": "2026-12-30T06:45:58.746Z",
+ "edition": "2026-12-30T04:28:45.611Z",
  "stories": {
   "3a460b943ed5": {
    "id": "3a460b943ed5",
@@ -2714,13 +2714,14 @@
   },
   "73b5f83aca1b": {
    "id": "73b5f83aca1b",
-   "printed_at": "2026-12-26T05:01:11.354Z",
-   "eta": "2026-12-26T11:01:11.354Z",
-   "status": "none",
-   "updated_at": "2026-12-26T06:32:08.237Z",
-   "attempts": 2,
-   "miss": true,
-   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "published",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 1,
+   "published_at": "2026-12-30T06:45:58.746Z",
+   "checked_at": "2026-12-30T06:42:30.497Z",
+   "body_hash": "53127794a8a839cd"
   },
   "93e0a6301865": {
    "id": "93e0a6301865",
@@ -2731,6 +2732,79 @@
    "attempts": 2,
    "miss": true,
    "miss_reason": "the act is reported only in our headline, not in the article (ruling 4)"
+  },
+  "299b944baa27": {
+   "id": "299b944baa27",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "published",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 1,
+   "published_at": "2026-12-30T06:45:58.746Z",
+   "checked_at": "2026-12-30T06:41:36.187Z",
+   "body_hash": "e3b0c44298fc1c14"
+  },
+  "96d558d1036c": {
+   "id": "96d558d1036c",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "coming",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "a7b7a5533858": {
+   "id": "a7b7a5533858",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "coming",
+   "updated_at": "2026-12-30T06:48:10.135Z",
+   "attempts": 1
+  },
+  "c07a6046fdb1": {
+   "id": "c07a6046fdb1",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "coming",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 0,
+   "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet"
+  },
+  "e5f8d9d951d7": {
+   "id": "e5f8d9d951d7",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "not_due",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 1,
+   "not_due_reason": "No American government actor: the Constitution governs our governments."
+  },
+  "0dece7607626": {
+   "id": "0dece7607626",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "not_due",
+   "updated_at": "2026-12-30T06:45:58.746Z",
+   "attempts": 1,
+   "not_due_reason": "A remark with no official act gives no power to measure. If the story also reports an official act (a strike, a firing, a waiver, a decision), type THAT act, not the remark. A treaty-negotiate row nee"
+  },
+  "18410aee2ae0": {
+   "id": "18410aee2ae0",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "coming",
+   "updated_at": "2026-12-30T06:51:13.169Z",
+   "attempts": 1
+  },
+  "6fd4a64cb5ea": {
+   "id": "6fd4a64cb5ea",
+   "printed_at": "2026-12-30T05:12:26.170Z",
+   "eta": "2026-12-30T11:12:26.170Z",
+   "status": "none",
+   "updated_at": "2026-12-30T06:51:13.205Z",
+   "attempts": 2,
+   "miss": true,
+   "miss_reason": "no event survived the worksheet checks, so a second request cannot add one: after the code checks it no longer meets the standard: missing applies it to this event with exact facts"
   }
  }
 }
