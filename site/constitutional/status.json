@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2026-12-30T11:16:17.987Z",
+ "updated_at": "2026-12-30T11:25:31.707Z",
  "edition": "2026-12-30T04:28:45.611Z",
  "stories": {
   "3a460b943ed5": {
@@ -2751,7 +2751,7 @@
    "printed_at": "2026-12-30T05:12:26.170Z",
    "eta": "2026-12-30T11:12:26.170Z",
    "status": "none",
-   "updated_at": "2026-12-30T11:16:17.987Z",
+   "updated_at": "2026-12-30T11:25:31.707Z",
    "attempts": 0,
    "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
    "miss": true,
@@ -2762,7 +2762,7 @@
    "printed_at": "2026-12-30T05:12:26.170Z",
    "eta": "2026-12-30T11:12:26.170Z",
    "status": "none",
-   "updated_at": "2026-12-30T11:16:17.987Z",
+   "updated_at": "2026-12-30T11:25:31.707Z",
    "attempts": 1,
    "waiting_reason": "retry skipped: this story already used a retry today ($0.0778); one retry per story per day",
    "miss": true,
@@ -2773,7 +2773,7 @@
    "printed_at": "2026-12-30T05:12:26.170Z",
    "eta": "2026-12-30T11:12:26.170Z",
    "status": "none",
-   "updated_at": "2026-12-30T11:16:17.987Z",
+   "updated_at": "2026-12-30T11:25:31.707Z",
    "attempts": 0,
    "waiting_reason": "no second outlet stored for this event (ruling 4) - not written yet",
    "miss": true,
@@ -2802,7 +2802,7 @@
    "printed_at": "2026-12-30T05:12:26.170Z",
    "eta": "2026-12-30T11:12:26.170Z",
    "status": "none",
-   "updated_at": "2026-12-30T11:16:17.987Z",
+   "updated_at": "2026-12-30T11:25:31.707Z",
    "attempts": 1,
    "waiting_reason": "retry skipped: this story already used a retry today ($0.1042); one retry per story per day",
    "miss": true,
