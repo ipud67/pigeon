@@ -1,6 +1,6 @@
 {
  "note": "Constitutional Analysis status per story, written by scripts/constitutional-pass.mts. coming = being written, expected by eta; published = /constitutional/analyses/<id>.json; none = no analysis for this story.",
- "updated_at": "2027-01-02T06:38:28.150Z",
+ "updated_at": "2027-01-02T07:05:37.310Z",
  "edition": "2027-01-02T04:19:56.900Z",
  "stories": {
   "3a460b943ed5": {
@@ -2823,11 +2823,12 @@
    "printed_at": "2027-01-02T05:01:39.027Z",
    "eta": "2027-01-02T11:01:39.027Z",
    "status": "published",
-   "updated_at": "2027-01-02T06:29:03.774Z",
+   "updated_at": "2027-01-02T07:05:59.844Z",
    "attempts": 1,
    "published_at": "2027-01-02T06:29:03.774Z",
    "checked_at": "2027-01-02T06:25:09.445Z",
-   "body_hash": "3ae5a0b4caaf07f9"
+   "body_hash": "3ae5a0b4caaf07f9",
+   "second_read_at": "2027-01-02T07:05:59.844Z"
   },
   "3f8f2ff6e5ac": {
    "id": "3f8f2ff6e5ac",
@@ -2844,11 +2845,12 @@
    "printed_at": "2027-01-02T05:01:39.027Z",
    "eta": "2027-01-02T11:01:39.027Z",
    "status": "published",
-   "updated_at": "2027-01-02T06:29:03.774Z",
+   "updated_at": "2027-01-02T07:06:30.518Z",
    "attempts": 1,
    "published_at": "2027-01-02T06:29:03.774Z",
    "checked_at": "2027-01-02T06:25:29.345Z",
-   "body_hash": "e3b0c44298fc1c14"
+   "body_hash": "e3b0c44298fc1c14",
+   "second_read_at": "2027-01-02T07:06:30.518Z"
   },
   "cc68997ce40e": {
    "id": "cc68997ce40e",
